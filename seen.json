@@ -4,6 +4,7 @@
     "cisa-kev:CVE-2026-147577",
     "cisa-kev:CVE-2026-0342",
     "cisa-kev:CVE-2026-105519",
-    "rss:Unit 42:2e140b33a2178cb58e5c749024fc89df1892f915926ac747e3b06f974e27e9b4"
+    "rss:Unit 42:2e140b33a2178cb58e5c749024fc89df1892f915926ac747e3b06f974e27e9b4",
+    "cisa-kev:CVE-2026-140097"
   ]
 }
