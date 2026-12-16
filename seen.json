@@ -7,6 +7,17 @@
     "rss:Unit 42:2e140b33a2178cb58e5c749024fc89df1892f915926ac747e3b06f974e27e9b4",
     "cisa-kev:CVE-2026-140097",
     "cisa-kev:CVE-2026-142119",
-    "cisa-kev:CVE-2026-123903"
+    "cisa-kev:CVE-2026-123903",
+    "cisa-kev:CVE-2022-32793",
+    "cisa-kev:CVE-2022-26771",
+    "cisa-kev:CVE-2024-3157",
+    "cisa-kev:CVE-2026-120017",
+    "cisa-kev:CVE-2025-29927",
+    "cisa-kev:CVE-2026-86934",
+    "cisa-kev:CVE-2026-58072",
+    "cisa-kev:CVE-2026-58073",
+    "cisa-kev:CVE-2026-41225",
+    "cisa-kev:CVE-2025-54249",
+    "cisa-kev:CVE-2025-4576"
   ]
 }
