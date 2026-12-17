@@ -18,6 +18,15 @@
     "cisa-kev:CVE-2026-58073",
     "cisa-kev:CVE-2026-41225",
     "cisa-kev:CVE-2025-54249",
-    "cisa-kev:CVE-2025-4576"
+    "cisa-kev:CVE-2025-4576",
+    "cisa-kev:CVE-2025-4123",
+    "cisa-kev:CVE-2025-4388",
+    "cisa-kev:CVE-2025-46337",
+    "cisa-kev:CVE-2024-38474",
+    "cisa-kev:CVE-2024-25608",
+    "cisa-kev:CVE-2024-37152",
+    "cisa-kev:CVE-2023-45648",
+    "cisa-kev:CVE-2022-0342",
+    "cisa-kev:CVE-2026-142383"
   ]
 }
