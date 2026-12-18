@@ -32,6 +32,17 @@
     "cisa-kev:CVE-2026-145705",
     "cisa-kev:CVE-2026-151754",
     "cisa-kev:CVE-2026-154269",
-    "cisa-kev:CVE-2026-133146"
+    "cisa-kev:CVE-2026-133146",
+    "cisa-kev:CVE-2026-152070",
+    "cisa-kev:CVE-2026-152079",
+    "cisa-kev:CVE-2026-146888",
+    "cisa-kev:CVE-2026-146879",
+    "cisa-kev:CVE-2026-146868",
+    "cisa-kev:CVE-2026-146859",
+    "cisa-kev:CVE-2026-146857",
+    "cisa-kev:CVE-2026-155117",
+    "cisa-kev:CVE-2026-155111",
+    "cisa-kev:CVE-2026-155112",
+    "rss:Google Project Zero:a60d341161c6b7114b40f15427173fb9862244565668b0c6fe289bfe504cc03f"
   ]
 }
