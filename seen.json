@@ -45,6 +45,10 @@
     "cisa-kev:CVE-2026-155112",
     "rss:Google Project Zero:a60d341161c6b7114b40f15427173fb9862244565668b0c6fe289bfe504cc03f",
     "cisa-kev:CVE-2026-138442",
-    "cisa-kev:CVE-2026-145459"
+    "cisa-kev:CVE-2026-145459",
+    "cisa-kev:CVE-2026-156442",
+    "cisa-kev:CVE-2026-156441",
+    "cisa-kev:CVE-2026-125615",
+    "cisa-kev:CVE-2026-144980"
   ]
 }
