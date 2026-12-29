@@ -49,6 +49,9 @@
     "cisa-kev:CVE-2026-156442",
     "cisa-kev:CVE-2026-156441",
     "cisa-kev:CVE-2026-125615",
-    "cisa-kev:CVE-2026-144980"
+    "cisa-kev:CVE-2026-144980",
+    "cisa-kev:CVE-2026-152654",
+    "cisa-kev:CVE-2026-139968",
+    "cisa-kev:CVE-2026-155261"
   ]
 }
