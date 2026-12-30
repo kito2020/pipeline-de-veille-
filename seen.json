@@ -56,6 +56,14 @@
     "cisa-kev:CVE-2026-161211",
     "cisa-kev:CVE-2026-52728",
     "cisa-kev:CVE-2020-15175",
-    "cisa-kev:CVE-2026-149358"
+    "cisa-kev:CVE-2026-149358",
+    "cisa-kev:CVE-2026-107105",
+    "cisa-kev:CVE-2026-149566",
+    "cisa-kev:CVE-2026-13403",
+    "cisa-kev:CVE-2026-107101",
+    "cisa-kev:CVE-2026-94182",
+    "cisa-kev:CVE-2026-160616",
+    "cisa-kev:CVE-2026-160618",
+    "cisa-kev:CVE-2026-160619"
   ]
 }
